@@ -1,5 +1,7 @@
 # KaliLinux-BruteForceMedusa
 
+# Os prints dos resultados estão todos na pasta '/images'
+
 # Simulação de Ataque Brute Force com Medusa e Kali Linux
 
 ## 1. Objetivo
